@@ -1,0 +1,5 @@
+apache-airflow
+apache-airflow-providers-google
+google-api-core
+apache-airflow[gcp]
+apache-airflow-providers-standard
